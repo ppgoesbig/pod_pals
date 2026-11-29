@@ -1,0 +1,33 @@
+Hey, good morning, Ziad. Hope you slept okay. It's Sunday, November twenty-ninth. A quiet, sunny one, with something small this morning and something tonight, and a lot of open space in between.
+
+Here's one to think about while you move. When the water-repellent finish on a rain jacket wears off and the outside fabric soaks through, what's that called? Answer's at the end.
+
+Weather's on your side today. Cold and clear this morning, mid-thirties, warming to the mid-fifties this afternoon with barely any wind. Clouds roll in tonight, then gusty downpours come through overnight, so tomorrow's morning commute looks soggy, and the wind kicks up near forty in the afternoon.
+
+Okay, the day. Your calendar has a shelf thing on there at eight-thirty this morning, about an hour.
+
+Then nothing at all until eight-thirty tonight, when there are plans on there for about an hour. The rain shouldn't show up until after that, so the bike's probably fine tonight.
+
+Alright, news. Just two today.
+
+One for your ears. Tidal says it's pulling all fully A.I.-generated music off its service, something like twenty-seven million songs, starting December ninth. Songs where people used A.I. as a tool can stay. It's the clearest line any of the big streaming apps has drawn so far.
+
+And a quieter good one. U.S. traffic deaths in the first half of this year dropped about two and a half percent, apparently the lowest rate since twenty fourteen. Still more than sixteen thousand people, so not exactly a victory lap. But it's moving the right way, which, as someone on a bike most days, is kind of nice to hear.
+
+Today's challenge is a making one. Pick one small broken thing you've been stepping around. A wobbly chair, a loose cabinet handle, a jacket missing a button, a cable that only works at an angle. Give it twenty minutes this afternoon, while it's bright and you've got nowhere to be. Even if you only get it halfway, you'll know what it actually needs.
+
+Okay, something you've been learning. Remember picking out that tiny e-ink reader? Here's what's actually going on behind that screen.
+
+An e-ink screen is full of tiny capsules, each one about as wide as a human hair. Inside every capsule is a clear fluid with two kinds of particles floating in it. White ones carrying a negative charge, and black ones carrying a positive charge. Above and below the capsules are thin electrodes. Put a voltage across one spot, and the white particles get pulled to the top, or the black ones do. So every pixel is literally a little cloud of pigment moving up or down.
+
+That's why it looks like paper. There's no light shining at you, like on a phone. The screen just reflects whatever light is in the room, the same way ink does. So it's easy to read in bright sun, and you need a front light in the dark.
+
+Here's the clever part. Once the particles are in place, they stay put, even with the power off. That's called being bistable. So the screen only uses energy when the picture changes. A page you leave up costs basically nothing, which is why these things go weeks on a charge.
+
+And that explains the slowness too. The particles have to physically swim through the fluid. That takes a good fraction of a second, way too slow for smooth video. Cold makes it worse, because the fluid gets thicker, so a reader left out on a freezing day gets kind of sluggish.
+
+Oh, and that black and white flash you see every few pages? Particles don't always land exactly where they should, so faint leftovers of the old page build up. That's called ghosting. The flash shakes everything all the way to black, then white, to reset the slate.
+
+So: calendar says a shelf thing at eight-thirty and plans at eight-thirty tonight. Fix one small broken thing. The answer: it's called wetting out.
+
+Enjoy the sun, Ziad.
