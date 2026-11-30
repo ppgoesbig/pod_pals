@@ -11,6 +11,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
     <item>
+      <title>Morning Memo - Mon Nov 30</title>
+      <description>Hey, good morning, Ziad. Hope the rain didn&#x27;t keep you up. It&#x27;s Monday, November thirtieth, last day of the month. Calendar&#x27;s packed pretty tight this morning, then it loosens up after work.</description>
+      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-30.mp3" length="3579864" type="audio/mpeg"/>
+      <guid isPermaLink="false">memo-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0400</pubDate>
+      <itunes:duration>4:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-30.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-30.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Morning Memo - Sun Nov 29</title>
       <description>Hey, good morning, Ziad. Hope you slept okay. It&#x27;s Sunday, November twenty-ninth. A quiet, sunny one, with something small this morning and something tonight, and a lot of open space in between.</description>
       <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-29.mp3" length="3055116" type="audio/mpeg"/>
@@ -328,17 +339,6 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-01.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-01.txt" type="text/plain" language="en"/>
-    </item>
-    <item>
-      <title>Morning Memo - Sat Oct 31</title>
-      <description>Morning, Ziad. Saturday the thirty-first, Halloween. A hard run up front, a quiet middle, and a couple of parties on there for tonight.</description>
-      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-10-31.mp3" length="3492720" type="audio/mpeg"/>
-      <guid isPermaLink="false">memo-2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>4:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-10-31.vtt" type="text/vtt" language="en"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-10-31.txt" type="text/plain" language="en"/>
     </item>
   </channel>
 </rss>
