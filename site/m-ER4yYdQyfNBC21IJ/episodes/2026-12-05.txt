@@ -1,0 +1,47 @@
+Hey, good morning, Ziad. Hope the first night of Chanukah was a nice one. It's Saturday, December fifth. Pretty full Saturday on the calendar, starting with a run and ending late.
+
+Here's one to think about while you move. In an L.C.D. screen, what does the liquid crystal actually do to the light? Answer's at the end.
+
+Weather's kind of a gift today. Dry and weirdly warm, up in the mid-sixties, with a west breeze gusting near twenty this morning that settles down by afternoon. Sunday stays mostly dry, then heavy, windy rain moves in Sunday night.
+
+Okay, the day. Calendar has the interval run at seven, about an hour.
+
+Then a short block on there at nine, and chores from nine-thirty till noon.
+
+There's a call on there at noon.
+
+Then a woodworking block at the makerspace from twelve-thirty to two.
+
+And a winter market on there from two to eight. Plans after that, from eight till about eleven. So it's a long one on your feet, and there's not much of a gap for real food, so maybe eat something proper around noon.
+
+Alright, news. Just two today.
+
+One from your corner. Meta says realistic A.I. images, video, and audio posted without a label won't get recommended to people who don't already follow you anymore, and repeat offenders get restricted. And it ties into something photographers are annoyed about. The New York Times apparently told its freelance photographers not to use Photoshop twenty twenty-seven on assignments. The worry is that some of its new A.I. features work so quietly that you could use one without realizing, and then the file's metadata says A.I. was involved. The Times can't run a photo marked that way. So which Photoshop you use now kind of matters.
+
+And a small useful one. Google added a setting that stops your search history from being used to train its A.I., without making you delete the history itself. Before, turning history off was the only way out. It's rolling out over the next few months.
+
+Okay, here's one for next week. A new spot called Lucky Parlor opened this week on Ralph Avenue, at the corner of Decatur, where Bed-Stuy runs into Ocean Hill. Quick bike ride from you.
+
+The idea is Tokyo-style chuka, which is basically Chinese food the way Japan cooks it, Cantonese and Sichuan flavors, served like an izakaya, so lots of small plates to share. Gyoza are the main thing, mostly around fifteen dollars. Apparently there's a yukari celery crunch, which sounds like a fun one, and spicy cucumbers. Cocktails are about eighteen.
+
+The room's kind of retro, wood paneling and checked tile. It's open every night from four, and you can reserve. A weeknight dinner with a friend or two seems like the right way to do it.
+
+Today's challenge is a photo one. At the market this afternoon, make one picture of somebody's hands at work. Wrapping something, counting change, holding up a piece to show someone. Ask first, and keep their face out of it.
+
+Okay, something to learn, since Chanukah started last night. Why does it land on a different day every year?
+
+It's because the Hebrew calendar runs on the moon and the sun at the same time. That's called a lunisolar calendar.
+
+Each month starts with a new moon, and a moon cycle is about twenty-nine and a half days. Twelve of those add up to about three hundred and fifty-four days. That's eleven days short of a solar year. So if you only followed the moon, every holiday would slide eleven days earlier each year, and in a few decades a spring holiday would be in the fall.
+
+That's exactly what happens with the Islamic calendar, which is purely lunar. Ramadan drifts through every season, all the way around in about thirty-three years.
+
+The Hebrew calendar fixes the drift by adding a whole extra month, seven times every nineteen years. That nineteen-year trick is called the Metonic cycle, and it works because nineteen solar years and two hundred and thirty-five moon cycles line up almost perfectly. So the holidays wobble back and forth within about a month, but never wander off.
+
+Chanukah always starts on the twenty-fifth of a month called Kislev. On the regular calendar, that lands anywhere from late November to late December, depending on where the cycle is.
+
+And one more neat part. Jewish days start at sundown, not midnight. That's why the first candle goes on the evening before the first full day.
+
+So: calendar says the run at seven, chores, the makerspace at twelve-thirty, the market from two, plans at eight. Shoot some hands. The answer: it twists the light so it passes the second polarizer, and voltage untwists it to block it.
+
+Have a good Saturday, Ziad.
