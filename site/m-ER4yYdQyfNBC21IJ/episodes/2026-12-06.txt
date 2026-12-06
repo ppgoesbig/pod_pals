@@ -1,0 +1,31 @@
+Hey, good morning, Ziad. Hope you got to sleep in a little. It's Sunday, December sixth. Calendar's calling it a rest day, with a couple of things sprinkled in and a movie tonight.
+
+Here's one to think about while you move. Why does glue on end grain make such a weak joint? Answer's at the end.
+
+Weather matters a little today. It's dry and mild, upper fifties, but the wind picks up from the east this afternoon, with gusts around thirty. Rain moves in tonight, so the ride home from the movie could be wet, and after midnight it gets heavy and really gusty.
+
+Okay, today. Your calendar has the whole day marked as rest. There's a call on there at noon, a reset block at five, and a movie from seven to nine. Lots of open space in between, which is kind of the point.
+
+Alright, news. Just two today.
+
+One from your corner. Amazon put out its first open-weight A.I. model, called Ergo. It.s really big, over a trillion parameters, and it's built mostly for coding agents, the long, many-step kind of work. Open-weight means a company can download it and run it on its own machines, so their prompts and files never go to an outside A.I. company. Amazon says it's the most capable open model from an American company. Independent tests are still coming in, and on some public coding tests a Chinese model still edges it out.
+
+And a nice small one from far away. The Gambia voted for president on Saturday, and they still do it with marbles. Each voter gets one marble and drops it into a metal drum painted for their candidate. There's a little bell inside, so if anyone tries to sneak in a second one, everyone hears it. They've done it this way since the sixties, because it works no matter whether you can read.
+
+Okay, here's one for next weekend. Clay Space, a ceramics studio on Calyer Street in Greenpoint, is doing its holiday market from Friday the eleventh through Sunday the thirteenth. More than fifty potters, a lot of them members and staff from the studio itself. So mugs, vases, little sculptures, all handmade. Friday's the opening night, six to nine. Saturday runs eleven to six, and Sunday wraps up eleven to five. No price listed, so it's probably free to walk in. It's an easy ride up from you.
+
+Today's challenge is for your head. Take a walk with no destination. At every corner, just turn whichever way looks more interesting. No map, no podcast, maybe twenty minutes. Get it in before the afternoon wind shows up.
+
+Okay, something to learn. Remember chasing that blue cast in print-to-web conversions? Here's what an I.C.C. profile is actually doing in that moment.
+
+A color number, like a C.M.Y.K. value, doesn't mean a color on its own. It's really just instructions for one particular press, ink, and paper. The profile is the dictionary that says what color those numbers actually make.
+
+And a conversion never goes straight from one device to another. It goes through a middle language, called the profile connection space. That's basically a description of color the way a human eye sees it. The source profile translates into that middle language, and the destination profile translates back out. So if the source profile is missing or wrong, you're reading the right numbers with the wrong dictionary. That's where a cast comes from.
+
+Then there's the problem that the two sides can't show the same range of colors. Screens can do bright, saturated blues and greens that ink just can't. Rendering intent is the rule for what happens to the colors that don't fit. Relative colorimetric keeps everything that fits exactly, and pushes the rest to the nearest color it can make. Perceptual squeezes the whole range down a little, so the relationships between colors survive, even if nothing's exact.
+
+Black point compensation is about the darkest part. Paper's black is really kind of a dark gray, and a screen's black is much deeper. Without compensation, that gray gets copied literally. Going print to screen, your shadows look flat and milky. Going the other way, all the deep screen shadows get crushed into one blob of ink. With it on, black maps to black, and everything in between gets spread out evenly. That's usually why flipping it on suddenly makes a conversion look right.
+
+So: calendar says rest, a call at noon, reset at five, movie at seven. Take a walk with no map. The answer: end grain's like a bundle of straws, it soaks up the glue and starves the joint.
+
+Enjoy the slow Sunday, Ziad.
