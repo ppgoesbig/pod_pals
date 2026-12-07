@@ -11,6 +11,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
     <item>
+      <title>Morning Memo - Mon Dec 7</title>
+      <description>Hey, good morning, Ziad. Hope you slept okay. It&#x27;s Monday, December seventh. A full, normal Monday on the calendar, with the day starting early and ending kind of quiet.</description>
+      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-07.mp3" length="3748197" type="audio/mpeg"/>
+      <guid isPermaLink="false">memo-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 -0400</pubDate>
+      <itunes:duration>5:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-07.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-07.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Morning Memo - Sun Dec 6</title>
       <description>Hey, good morning, Ziad. Hope you got to sleep in a little. It&#x27;s Sunday, December sixth. Calendar&#x27;s calling it a rest day, with a couple of things sprinkled in and a movie tonight.</description>
       <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-06.mp3" length="3630019" type="audio/mpeg"/>
@@ -328,17 +339,6 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-08.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-08.txt" type="text/plain" language="en"/>
-    </item>
-    <item>
-      <title>Morning Memo - Sat Nov 7</title>
-      <description>Morning, Ziad. Saturday the seventh. A hard one to start, a wide open afternoon, and a party on there tonight.</description>
-      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-07.mp3" length="3680174" type="audio/mpeg"/>
-      <guid isPermaLink="false">memo-2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>5:06</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-07.vtt" type="text/vtt" language="en"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-07.txt" type="text/plain" language="en"/>
     </item>
   </channel>
 </rss>
