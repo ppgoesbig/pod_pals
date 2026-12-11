@@ -11,6 +11,17 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
     <item>
+      <title>Morning Memo - Fri Dec 11</title>
+      <description>Hi, good morning, Ziad. Hope you got at least a little sleep. It&#x27;s Friday, December eleventh, and tonight&#x27;s the last night of Chanukah. Short workday on the calendar, then a long afternoon of building.</description>
+      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-11.mp3" length="3939413" type="audio/mpeg"/>
+      <guid isPermaLink="false">memo-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 -0400</pubDate>
+      <itunes:duration>5:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-11.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-11.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Morning Memo - Thu Dec 10</title>
       <description>Hi, good morning, Ziad. Hope you slept okay. It&#x27;s Thursday, December tenth, and the seventh night of Chanukah is tonight. Calendar starts early and runs right into the evening, with not a lot of air in between.</description>
       <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-10.mp3" length="4113389" type="audio/mpeg"/>
@@ -328,17 +339,6 @@
       <itunes:explicit>false</itunes:explicit>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-11.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-11.txt" type="text/plain" language="en"/>
-    </item>
-    <item>
-      <title>Morning Memo - Tue Nov 10</title>
-      <description>Morning, Ziad. Tuesday the tenth. A bright, blustery one, with a short calendar and an open evening.</description>
-      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-10.mp3" length="3648200" type="audio/mpeg"/>
-      <guid isPermaLink="false">memo-2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>5:03</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-10.vtt" type="text/vtt" language="en"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-10.txt" type="text/plain" language="en"/>
     </item>
   </channel>
 </rss>

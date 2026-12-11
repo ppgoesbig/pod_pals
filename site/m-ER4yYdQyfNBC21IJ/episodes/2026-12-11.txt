@@ -1,0 +1,43 @@
+Hi, good morning, Ziad. Hope you got at least a little sleep. It's Friday, December eleventh, and tonight's the last night of Chanukah. Short workday on the calendar, then a long afternoon of building.
+
+Here's one to think about while you move. What does black point compensation actually fix when you convert color? Answer's at the end.
+
+Weather's easy. Dry and cloudy, around fifty, with a steady northwest breeze. It clears out and gets colder tonight, upper thirties, with gusts in the twenties on the ride home.
+
+Okay, the day. Calendar has last night's plans wrapping up at seven, and the gym on there at seven too.
+
+Then Godinger, just a half day, nine to one.
+
+There's an appointment on there at one, for an hour.
+
+Then the iMac block at the makerspace, two to five-thirty. That one's the whole afternoon.
+
+And bed's on there at eight-thirty. There's not much room for lunch between one and two, so maybe grab something real before you leave work.
+
+Alright, news.
+
+Israel actually did it. On Wednesday, Gadi Eisenkot won the confidence vote and got sworn in as prime minister, so Netanyahu is officially out. It's a thin minority government, so how long it lasts is the open question.
+
+One from your corner. Google put out Nano Banana three, its new image model, in the Gemini app. The useful part for you is the editing. It picks out individual objects in a picture, so you can change one thing and leave the rest alone. It can also make images with transparent backgrounds right away, and you can save a custom style from reference images, then call it up by name. It's rolling out to everyone eighteen and up, with limits depending on your plan.
+
+And one from the state. New York had A.I. read through about eighteen million words of state rules, looking for stuff that's outdated. Agency people went through what it flagged, and now there's a draft of five hundred and sixteen proposed changes across forty-two agencies. Some of them are kind of great. One rule still has people notify state agencies by telegraph. Another makes you show up in person to appeal a SUNY parking ticket. Nothing changes yet, though. Each one still has to go through the normal rule-making process or the legislature.
+
+Okay, here's one for next Saturday, the nineteenth. C. Hesse Cheese, a little cheese wholesaler in a warehouse on Morgan Avenue in East Williamsburg, is doing a December warehouse sale, starting at ten in the morning. It's free to walk in. The person running it apparently came up through some serious New York cheese shops and aging caves, so it's good stuff at warehouse prices. Kind of a perfect gift run, or just a very good weekend snack haul. It's a short ride from you.
+
+Today's challenge is for your head. When the candles go on tonight, sit with them for five minutes. No phone, no music. Just watch them burn down a little. Last night, eight candles, so it's a pretty good light to sit with.
+
+Okay, something you've been learning. Remember pricing out that shared car with friends? Here's what a lease is really charging you.
+
+Start with depreciation. A car loses value fastest right at the beginning. A big chunk goes in the first year or two, then the curve flattens out. That's the whole case for buying used. If you buy a car that's two or three years old, someone else already paid for the steepest part of the drop.
+
+A lease is basically renting that steep part. At signing, the bank picks a number called the residual value. That's its guess at what the car will be worth when the lease ends. Your payments mostly cover the gap between the price now and that residual. A higher residual means a smaller gap, which means a lower payment. That's why some cars lease cheap and others don't.
+
+Then there's the part that hides. It's called the money factor, and it's just an interest rate wearing a disguise. It shows up as a tiny decimal, like zero point zero zero two five, which sounds like nothing. Multiply it by twenty-four hundred and you get the rate you'd recognize. That one works out to six percent. And here's the sneaky bit. The finance charge gets figured on the price plus the residual, so you're paying interest on money for the whole car, not just the part you use up.
+
+So it's worth asking for the money factor out loud, and doing that times twenty-four hundred in your head. With the Fed raising rates this week, those numbers are creeping up too.
+
+Leasing makes sense if you want something new, with a warranty and one fixed payment, and you stay under the mileage cap. Buying a few years old usually wins if you'll keep it a while. A shared car that racks up miles kind of points that way.
+
+So: calendar says gym at seven, Godinger till one, an appointment at one, and the makerspace from two. Five minutes with the candles. The answer: it maps paper's grayish black to the screen's deep black, so shadows don't go flat or crushed.
+
+Have a good Friday, Ziad.
