@@ -11,6 +11,18 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
     <item>
+      <title>Morning Memo - Fri Dec 18</title>
+      <description>Hey, good morning, Ziad. Hope you got some decent sleep. It&#x27;s Friday, December eighteenth, and the calendar&#x27;s got a short work day and then a long stretch with your hands busy.</description>
+      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-18.mp3" length="3989568" type="audio/mpeg"/>
+      <guid isPermaLink="false">memo-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 -0400</pubDate>
+      <itunes:duration>5:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-18.jpg"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-18.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-18.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Morning Memo - Thu Dec 17</title>
       <description>Hey, good morning, Ziad. Hope you slept okay. It&#x27;s Thursday, December seventeenth. Calendar&#x27;s a busy little morning, a regular workday, and then the evening fills back up.</description>
       <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-17.mp3" length="4085177" type="audio/mpeg"/>
@@ -357,18 +369,6 @@
       <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-18.jpg"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-18.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-18.txt" type="text/plain" language="en"/>
-    </item>
-    <item>
-      <title>Morning Memo - Tue Nov 17</title>
-      <description>Morning, Ziad. Tuesday the seventeenth. A clear, quiet one, with a plain workday on the calendar and an easy evening.</description>
-      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-17.mp3" length="3411217" type="audio/mpeg"/>
-      <guid isPermaLink="false">memo-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>4:44</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-17.jpg"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-17.vtt" type="text/vtt" language="en"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-17.txt" type="text/plain" language="en"/>
     </item>
   </channel>
 </rss>
