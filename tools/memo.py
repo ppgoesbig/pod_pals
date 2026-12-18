@@ -253,7 +253,7 @@ def build_feed():
     <description>{html.escape(CFG['description'])}</description>
     <language>en-us</language>
     <itunes:author>{html.escape(CFG['author'])}</itunes:author>
-    <itunes:image href="{base}/cover.png"/>
+    <itunes:image href="{base}/cover-sunrise.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
