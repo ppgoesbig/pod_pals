@@ -7,6 +7,8 @@
   python tools/memo.py feed       # rebuild feed + index only
 
 Needs OPENROUTER_API_KEY in the environment, plus ffmpeg/ffprobe on PATH.
+Episode covers (tools/cover.py) also need Pillow and numpy; without them episodes
+still render and simply use the show cover.
 The published site lives in ./site and is deployed to GitHub Pages by the workflow.
 """
 import datetime as dt
@@ -216,6 +218,25 @@ def episode_title(day: dt.date) -> str:
     return f"{CFG['title']} - {day.strftime('%a %b')} {day.day}"
 
 
+def episode_art(day: dt.date):
+    """Make that day's cover (tools/cover.py) if it isn't there yet and return its path.
+
+    Never fatal: if the art can't be made, the episode just uses the show cover.
+    """
+    out = EPISODES / f"{day.isoformat()}.jpg"
+    if not out.exists():
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import cover
+            cover.episode(day, out)
+            print(f"  cover -> {out.name}")
+        except Exception as e:
+            out.unlink(missing_ok=True)
+            annotate(f"no episode cover for {day}: {type(e).__name__}: {e}")
+            return None
+    return out
+
+
 def build_feed():
     PUB.mkdir(parents=True, exist_ok=True)
     base = f"{CFG['site_url'].rstrip('/')}/{CFG['feed_path']}"
@@ -235,6 +256,8 @@ def build_feed():
                 transcript = (
                     f'\n      <podcast:transcript url="{base}/episodes/{mp3.stem}.vtt" type="text/vtt" language="en"/>'
                     f'\n      <podcast:transcript url="{base}/episodes/{mp3.stem}.txt" type="text/plain" language="en"/>')
+        art = episode_art(day)
+        image = f'\n      <itunes:image href="{base}/episodes/{art.name}"/>' if art else ""
         pub = dt.datetime.combine(day, dt.time(6, 0), tzinfo=dt.timezone(dt.timedelta(hours=-4)))
         items.append(f"""    <item>
       <title>{html.escape(episode_title(day))}</title>
@@ -243,7 +266,7 @@ def build_feed():
       <guid isPermaLink="false">memo-{mp3.stem}</guid>
       <pubDate>{email.utils.format_datetime(pub)}</pubDate>
       <itunes:duration>{secs // 60}:{secs % 60:02d}</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>{transcript}
+      <itunes:explicit>false</itunes:explicit>{image}{transcript}
     </item>""")
     feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
@@ -272,7 +295,7 @@ def prune():
     eps = sorted(EPISODES.glob("*.mp3"), reverse=True) if EPISODES.exists() else []
     for old in eps[keep:]:
         old.unlink()
-        for side in (old.with_suffix(".vtt"), old.with_suffix(".txt")):
+        for side in (old.with_suffix(".vtt"), old.with_suffix(".txt"), old.with_suffix(".jpg")):
             side.unlink(missing_ok=True)
         print(f"pruned {old.name}")
 

@@ -13,6 +13,7 @@ A private podcast that writes and voices a five-minute briefing every morning.
 - `prompts/daily.md` - what the daily writer is told to do (edit this to change the content)
 - `config.json` - TTS model and voice, feed title, how many episodes to keep
 - `tools/memo.py` - renders audio, builds the feed and voice sampler
+- `tools/cover.py` - draws the artwork: the show cover, plus a cover for each episode with small daily changes and the date
 - `.github/workflows/render.yml` - runs on every pushed script, or manually
 
 ## One-time setup
