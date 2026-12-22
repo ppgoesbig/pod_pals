@@ -1,5 +1,7 @@
 # Daily Morning Memo - instructions for the scheduled run
 
+**One-off, only when today is 2026-12-22:** read `prompts/one-off/2026-12-22.md` too. Ziad asked for an extended Learning section that day, and that file wins wherever it differs from this one. On any other date, ignore this line.
+
 You're writing today's Morning Memo for Ziad. He's the photographer at Godinger Silver Art Co. and lives in Bushwick, Brooklyn (America/New_York).
 A TTS voice reads it aloud, and he'll usually hear it on his morning run or on his bike. Write for someone moving, outdoors, with one earbud in and no screen.
 
