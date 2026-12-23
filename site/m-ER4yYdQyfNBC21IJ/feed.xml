@@ -11,6 +11,30 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
     <item>
+      <title>Morning Memo - Wed Dec 23</title>
+      <description>Hi, good morning, Ziad. Hope that late landing still left you some sleep. It&#x27;s Wednesday, December twenty-third, your first morning of the trip. Calendar&#x27;s a short remote workday, and then the evening&#x27;s wide open.</description>
+      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-23.mp3" length="3677353" type="audio/mpeg"/>
+      <guid isPermaLink="false">memo-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 -0400</pubDate>
+      <itunes:duration>5:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-23.jpg"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-23.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-23.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Morning Memo - Tue Dec 22</title>
+      <description>Hey, good morning, Ziad. Hope you slept okay, and didn&#x27;t stay up too late packing. It&#x27;s Tuesday, December twenty-second. Calendar&#x27;s a shorter workday, and then it turns into a travel night.</description>
+      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-22.mp3" length="6030254" type="audio/mpeg"/>
+      <guid isPermaLink="false">memo-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 -0400</pubDate>
+      <itunes:duration>8:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-22.jpg"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-22.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-22.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Morning Memo - Mon Dec 21</title>
       <description>Hi, good morning, Ziad. Hope you slept okay. It&#x27;s Monday, December twenty-first, the shortest day of the year. Calendar&#x27;s a regular workday with the tray on both ends, and then the evening turns into getting ready to leave.</description>
       <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-21.mp3" length="3895528" type="audio/mpeg"/>
@@ -345,30 +369,6 @@
       <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-23.jpg"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-23.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-23.txt" type="text/plain" language="en"/>
-    </item>
-    <item>
-      <title>Morning Memo - Sun Nov 22</title>
-      <description>Hey, good morning, Ziad. Hope you got a good sleep in. It&#x27;s Sunday, November twenty-second. A slow one on the calendar, with the weather turning on you later.</description>
-      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-22.mp3" length="3571400" type="audio/mpeg"/>
-      <guid isPermaLink="false">memo-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>4:57</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-22.jpg"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-22.vtt" type="text/vtt" language="en"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-22.txt" type="text/plain" language="en"/>
-    </item>
-    <item>
-      <title>Morning Memo - Sat Nov 21</title>
-      <description>Hi, good morning, Ziad. Hope you got some sleep. Today&#x27;s Saturday, November twenty-first. One hard run on the calendar, then a dry, mild day that&#x27;s pretty much all yours.</description>
-      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-21.mp3" length="3577983" type="audio/mpeg"/>
-      <guid isPermaLink="false">memo-2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>4:58</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-21.jpg"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-21.vtt" type="text/vtt" language="en"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-21.txt" type="text/plain" language="en"/>
     </item>
   </channel>
 </rss>
