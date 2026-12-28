@@ -1,0 +1,214 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.655
+Hey, good morning, Ziad.
+
+00:00:01.655 --> 00:00:05.586
+Hope the first night back in your own bed was a good one.
+
+00:00:05.586 --> 00:00:09.724
+It's Monday, December twenty-eighth, back to a regular week.
+
+00:00:09.724 --> 00:00:15.379
+The calendar's full from the morning till almost nine tonight, so it's a long one.
+
+00:00:15.379 --> 00:00:18.207
+Here's one to think about while you move.
+
+00:00:18.207 --> 00:00:23.310
+Before the safer silver trick, what toxic metal did old mirror makers use?
+
+00:00:23.310 --> 00:00:24.690
+Answer's at the end.
+
+00:00:24.690 --> 00:00:26.759
+Weather's the big thing today.
+
+00:00:26.759 --> 00:00:38.483
+The nor'easter is here, with heavy rain worst from late morning through the afternoon, and a high wind warning till about seven tonight, gusts maybe up to fifty or sixty.
+
+00:00:38.483 --> 00:00:43.172
+Definitely not a bike day, and it calms down and dries out tomorrow.
+
+00:00:43.172 --> 00:00:44.138
+Okay, the day.
+
+00:00:44.138 --> 00:00:49.517
+Your calendar has a lift at home at seven, so no going out in it for that one.
+
+00:00:49.517 --> 00:00:51.448
+Then Godinger, nine to five.
+
+00:00:51.448 --> 00:00:55.103
+At five-fifteen there's a quick grocery run on there.
+
+00:00:55.103 --> 00:00:59.724
+Then six to eight-thirty, it's the iMac project at the maker space.
+
+00:00:59.724 --> 00:01:02.552
+And a call on there at a quarter to nine.
+
+00:01:02.552 --> 00:01:05.586
+Maybe eat something real before the project.
+
+00:01:05.586 --> 00:01:06.552
+Alright, news.
+
+00:01:06.552 --> 00:01:09.172
+Kind of a useful one from your corner.
+
+00:01:09.172 --> 00:01:13.862
+ChatGPT's Mac app has a new meeting mode people are calling the dot.
+
+00:01:13.862 --> 00:01:22.552
+Instead of a bot joining the call, it just listens to the audio on your computer, so nobody sees an extra name in the meeting.
+
+00:01:22.552 --> 00:01:32.828
+It writes a transcript, you can quietly ask it questions while the meeting's going, and after, it makes notes and drafts the follow-ups you promised.
+
+00:01:32.828 --> 00:01:39.241
+It's only on business accounts for now, and you'd still have to tell people you're recording.
+
+00:01:39.241 --> 00:01:42.483
+That chip bill from last week has another turn.
+
+00:01:42.483 --> 00:01:46.414
+Trump said he won't sign it, and called it not necessary.
+
+00:01:46.414 --> 00:01:48.207
+But he also won't veto it.
+
+00:01:48.207 --> 00:01:52.276
+He says he'll just let it go through without his signature.
+
+00:01:52.276 --> 00:01:57.862
+So it looks like it becomes law anyway, with the location checks on exported A.I.
+
+00:01:57.862 --> 00:02:01.931
+chips and the ban on selling Nvidia's newest ones to China.
+
+00:02:01.931 --> 00:02:04.000
+And one that's a little weird.
+
+00:02:04.000 --> 00:02:08.483
+A strong El Niño has caused deadly floods and landslides in Peru.
+
+00:02:08.483 --> 00:02:11.172
+Dozens of people died in the last week.
+
+00:02:11.172 --> 00:02:18.828
+Potato deliveries into Lima dropped about thirteen percent this month compared to last year, and prices jumped.
+
+00:02:18.828 --> 00:02:22.552
+Apparently it's even messing with French fry supplies.
+
+00:02:22.552 --> 00:02:24.897
+Okay, here's one for next weekend.
+
+00:02:24.897 --> 00:02:29.103
+Mulchfest is back, the city's Christmas tree recycling thing.
+
+00:02:29.103 --> 00:02:36.276
+You drop off a tree at a park, and on chipping weekend they run them through a wood chipper on the spot.
+
+00:02:36.276 --> 00:02:40.966
+The listings have chipping weekend starting Saturday, January ninth.
+
+00:02:40.966 --> 00:02:45.793
+Maria Hernandez Park has been one of the chipping sites in past years.
+
+00:02:45.793 --> 00:02:52.414
+The fun part is you can take home a bag of fresh mulch for free, even if you don't bring a tree.
+
+00:02:52.414 --> 00:02:54.621
+It kind of smells like a forest.
+
+00:02:54.621 --> 00:02:56.966
+Today's challenge is a social one.
+
+00:02:56.966 --> 00:03:01.655
+Send one short message to a friend you didn't see over the holidays.
+
+00:03:01.655 --> 00:03:05.448
+Just one thing that made you think of them on the trip.
+
+00:03:05.448 --> 00:03:06.483
+Okay, learning.
+
+00:03:06.483 --> 00:03:10.276
+Remember building that tool to sort photos by likeness?
+
+00:03:10.276 --> 00:03:13.586
+Here's what's going on inside, one level deeper.
+
+00:03:13.586 --> 00:03:19.379
+The software turns each photo into a list of numbers, usually a few hundred of them.
+
+00:03:19.379 --> 00:03:21.655
+That list is called an embedding.
+
+00:03:21.655 --> 00:03:26.966
+Think of it as an address, where photos that look alike land near each other.
+
+00:03:26.966 --> 00:03:29.586
+Nobody tells it what the numbers mean.
+
+00:03:29.586 --> 00:03:32.345
+There's no slot for spoons or for shiny.
+
+00:03:32.345 --> 00:03:35.655
+The model learns them by itself during training.
+
+00:03:35.655 --> 00:03:38.552
+One famous way to train it is called CLIP.
+
+00:03:38.552 --> 00:03:43.103
+It looked at hundreds of millions of pictures with their captions.
+
+00:03:43.103 --> 00:03:48.207
+For each real pair, it pulled the picture and its caption closer together.
+
+00:03:48.207 --> 00:03:51.172
+For mismatched pairs, it pushed them apart.
+
+00:03:51.172 --> 00:03:56.345
+Do that enough times, and pictures and words end up sharing the same space.
+
+00:03:56.345 --> 00:04:01.172
+That's why you can type "gold fork on white" and find matching photos.
+
+00:04:01.172 --> 00:04:09.172
+To decide how alike two photos are, the software usually checks the angle between their addresses, not the distance.
+
+00:04:09.172 --> 00:04:11.241
+It's called cosine similarity.
+
+00:04:11.241 --> 00:04:12.897
+Then grouping is simple.
+
+00:04:12.897 --> 00:04:17.517
+Find the bunches sitting close together, and each bunch is a group.
+
+00:04:17.517 --> 00:04:21.034
+Here's the catch, and it matters for product shots.
+
+00:04:21.034 --> 00:04:24.552
+The model groups by whatever stands out most to it.
+
+00:04:24.552 --> 00:04:33.586
+If every photo is a silver piece on white, it might sort by camera angle or by how much glare there is, not by which product it is.
+
+00:04:33.586 --> 00:04:38.966
+So if the groups look off, it's not broken, it's just noticing something else.
+
+00:04:38.966 --> 00:04:46.897
+So: calendar says lift at seven, Godinger till five, groceries, the iMac project at six, a call at quarter to nine.
+
+00:04:46.897 --> 00:04:48.069
+Send one message.
+
+00:04:48.069 --> 00:04:50.552
+The answer: mercury, mixed with tin.
+
+00:04:50.552 --> 00:04:52.000
+Stay dry today, Ziad.

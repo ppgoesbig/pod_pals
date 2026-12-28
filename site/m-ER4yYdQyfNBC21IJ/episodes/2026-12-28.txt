@@ -1,0 +1,45 @@
+Hey, good morning, Ziad. Hope the first night back in your own bed was a good one. It's Monday, December twenty-eighth, back to a regular week. The calendar's full from the morning till almost nine tonight, so it's a long one.
+
+Here's one to think about while you move. Before the safer silver trick, what toxic metal did old mirror makers use? Answer's at the end.
+
+Weather's the big thing today. The nor'easter is here, with heavy rain worst from late morning through the afternoon, and a high wind warning till about seven tonight, gusts maybe up to fifty or sixty. Definitely not a bike day, and it calms down and dries out tomorrow.
+
+Okay, the day. Your calendar has a lift at home at seven, so no going out in it for that one.
+
+Then Godinger, nine to five.
+
+At five-fifteen there's a quick grocery run on there.
+
+Then six to eight-thirty, it's the iMac project at the maker space.
+
+And a call on there at a quarter to nine.
+
+Maybe eat something real before the project.
+
+Alright, news.
+
+Kind of a useful one from your corner. ChatGPT's Mac app has a new meeting mode people are calling the dot. Instead of a bot joining the call, it just listens to the audio on your computer, so nobody sees an extra name in the meeting. It writes a transcript, you can quietly ask it questions while the meeting's going, and after, it makes notes and drafts the follow-ups you promised. It's only on business accounts for now, and you'd still have to tell people you're recording.
+
+That chip bill from last week has another turn. Trump said he won't sign it, and called it not necessary. But he also won't veto it. He says he'll just let it go through without his signature. So it looks like it becomes law anyway, with the location checks on exported A.I. chips and the ban on selling Nvidia's newest ones to China.
+
+And one that's a little weird. A strong El Niño has caused deadly floods and landslides in Peru. Dozens of people died in the last week. Potato deliveries into Lima dropped about thirteen percent this month compared to last year, and prices jumped. Apparently it's even messing with French fry supplies.
+
+Okay, here's one for next weekend. Mulchfest is back, the city's Christmas tree recycling thing. You drop off a tree at a park, and on chipping weekend they run them through a wood chipper on the spot. The listings have chipping weekend starting Saturday, January ninth. Maria Hernandez Park has been one of the chipping sites in past years. The fun part is you can take home a bag of fresh mulch for free, even if you don't bring a tree. It kind of smells like a forest.
+
+Today's challenge is a social one. Send one short message to a friend you didn't see over the holidays. Just one thing that made you think of them on the trip.
+
+Okay, learning. Remember building that tool to sort photos by likeness? Here's what's going on inside, one level deeper.
+
+The software turns each photo into a list of numbers, usually a few hundred of them. That list is called an embedding. Think of it as an address, where photos that look alike land near each other.
+
+Nobody tells it what the numbers mean. There's no slot for spoons or for shiny. The model learns them by itself during training. One famous way to train it is called CLIP. It looked at hundreds of millions of pictures with their captions. For each real pair, it pulled the picture and its caption closer together. For mismatched pairs, it pushed them apart. Do that enough times, and pictures and words end up sharing the same space. That's why you can type "gold fork on white" and find matching photos.
+
+To decide how alike two photos are, the software usually checks the angle between their addresses, not the distance. It's called cosine similarity.
+
+Then grouping is simple. Find the bunches sitting close together, and each bunch is a group.
+
+Here's the catch, and it matters for product shots. The model groups by whatever stands out most to it. If every photo is a silver piece on white, it might sort by camera angle or by how much glare there is, not by which product it is. So if the groups look off, it's not broken, it's just noticing something else.
+
+So: calendar says lift at seven, Godinger till five, groceries, the iMac project at six, a call at quarter to nine. Send one message. The answer: mercury, mixed with tin.
+
+Stay dry today, Ziad.
