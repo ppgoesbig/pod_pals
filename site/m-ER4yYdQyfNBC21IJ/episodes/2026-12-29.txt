@@ -1,0 +1,39 @@
+Hi, good morning, Ziad. Hope you slept okay. It's Tuesday, December twenty-ninth. Calendar's a full one today, work and then an evening that runs pretty late.
+
+Quick question to chew on while you move. Why is a flight heading east usually faster than the one heading west?
+
+Weather's calm after yesterday's mess. Partly sunny and dry, high near fifty, with a steady west wind around fifteen, so riding west is the harder direction. Rain might come back after one in the morning.
+
+Okay, today. Your calendar has an easy twenty-five minute run at seven. Then Godinger, nine to five. There's a stop at home on there around five-thirty. After that, a planning meeting at six, and evening plans from eight.
+
+Alright, news.
+
+The big one. Early yesterday, the U.S. bombed a naval shipyard in Havana. Trump called it a precision strike on Cuba's drone and missile program, and said about thirty bombs were dropped. Cuba's president called it cowardly, said Cuba has no weapons meant for the U.S., and said one person was hurt. Trump hasn't shown evidence of an actual threat. Democratic leaders in Congress say they weren't really consulted, and the House might try to stop it.
+
+This one's kind of yours. Hochul signed a law that makes A.I. image companies tag the pictures they make as A.I., right in the file's metadata. So it's not a visible label on the image, it's hidden info that travels with the file. Another law makes A.I. developers post an overview of what data they trained on. Her office didn't say when either one kicks in. The catch with metadata is that it gets stripped pretty easily, so a screenshot or a re-save can lose it.
+
+And apparently Nature has been offline since Christmas Eve. Springer Nature, the publisher, found a cyber attack and pulled its sites, including SpringerLink and the system scientists use to submit papers. They say there's no sign research records were touched, and they expect to bring things back in stages over about a week.
+
+Okay, one for next week. Under Talon Bar on Wyckoff Avenue, right by Myrtle-Wyckoff, there's a little speakeasy room called No Exit that does free stand-up on Thursdays at eight. It's called Slander Factory, with a rotating lineup. No drink minimum. You reserve a free spot online. The listing I found is from earlier this year, so I'd check it's still on, but Thursday the seventh could be an easy, cheap night out after New Year's.
+
+Today's challenge is a mind one. On your way to work and back, count every triangle you see holding something up. Bridges, the el, scaffolding, a bike frame. Just notice how many there are, and you'll see why in a sec.
+
+Okay, learning. Remember pricing out that steel display shelf? Here's why some shelves wobble sideways and some don't, and it all comes down to triangles.
+
+So picture a plain rectangle frame. Four posts and rails, corners joined. Push the top sideways, and it leans into a slanted shape, kind of like a parallelogram. That's called racking. The weird part is that no piece got longer or shorter. The angles just changed. So a rectangle doesn't really fight back.
+
+A triangle can't do that. Once you know the three side lengths, the angles are locked. So the only way to squish a triangle is to stretch or crush one of its sides.
+
+That's the trick. Add one diagonal to that rectangle, and now it's two triangles. Push the top sideways, and the diagonal either gets pulled or pushed along its length. Steel and wood are really strong that way, and much weaker when they're bent.
+
+Thin cables or wire can only pull, they go slack if you push them. That's why you often see an X on the back of steel shelving. One cable takes the load when it leans left, the other when it leans right.
+
+There are two other ways to stop racking. One is really stiff corners, like welded joints or big metal plates, which kind of act like tiny triangles in the corner. The other is a solid back panel. A sheet of plywood nailed on the back is basically endless little triangles all at once, which is why a bookcase feels flimsy until the back goes on.
+
+A bike's main frame is the same idea, two triangles sharing a tube.
+
+So: calendar says a run at seven, Godinger till five, home around five-thirty, a meeting at six, and evening plans at eight. And count those triangles on the way.
+
+Oh, and the answer. Eastbound flights ride the jet stream, west-to-east winds that can top a hundred fifty miles an hour.
+
+Have a good one, Ziad.

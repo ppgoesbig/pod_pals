@@ -11,6 +11,18 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
     <item>
+      <title>Morning Memo - Tue Dec 29</title>
+      <description>Hi, good morning, Ziad. Hope you slept okay. It&#x27;s Tuesday, December twenty-ninth. Calendar&#x27;s a full one today, work and then an evening that runs pretty late.</description>
+      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-29.mp3" length="3628765" type="audio/mpeg"/>
+      <guid isPermaLink="false">memo-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 -0400</pubDate>
+      <itunes:duration>5:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-29.jpg"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-29.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-29.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Morning Memo - Mon Dec 28</title>
       <description>Hey, good morning, Ziad. Hope the first night back in your own bed was a good one. It&#x27;s Monday, December twenty-eighth, back to a regular week. The calendar&#x27;s full from the morning till almost nine tonight, so it&#x27;s a long one.</description>
       <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-28.mp3" length="3512155" type="audio/mpeg"/>
@@ -357,18 +369,6 @@
       <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-29.jpg"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-29.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-29.txt" type="text/plain" language="en"/>
-    </item>
-    <item>
-      <title>Morning Memo - Sat Nov 28</title>
-      <description>Hey, good morning, Ziad. Hope last night was a good one. It&#x27;s Saturday, November twenty-eighth. Easy day on the calendar, mostly a run and then nothing at all.</description>
-      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-28.mp3" length="3926561" type="audio/mpeg"/>
-      <guid isPermaLink="false">memo-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>5:27</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-28.jpg"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-28.vtt" type="text/vtt" language="en"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-28.txt" type="text/plain" language="en"/>
     </item>
   </channel>
 </rss>
