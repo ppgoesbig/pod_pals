@@ -11,6 +11,18 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
     <item>
+      <title>Morning Memo - Thu Dec 31</title>
+      <description>Hey, good morning, Ziad. Hope you slept okay. It&#x27;s Thursday, December thirty-first, last one of the year. Calendar&#x27;s got a train on it this morning, so it&#x27;s part work, part getting out of town.</description>
+      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-31.mp3" length="3470150" type="audio/mpeg"/>
+      <guid isPermaLink="false">memo-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 -0400</pubDate>
+      <itunes:duration>4:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-31.jpg"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-31.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-31.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Morning Memo - Tue Dec 29</title>
       <description>Hi, good morning, Ziad. Hope you slept okay. It&#x27;s Tuesday, December twenty-ninth. Calendar&#x27;s a full one today, work and then an evening that runs pretty late.</description>
       <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-29.mp3" length="3628765" type="audio/mpeg"/>
@@ -357,18 +369,6 @@
       <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-30.jpg"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-30.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-30.txt" type="text/plain" language="en"/>
-    </item>
-    <item>
-      <title>Morning Memo - Sun Nov 29</title>
-      <description>Hey, good morning, Ziad. Hope you slept okay. It&#x27;s Sunday, November twenty-ninth. A quiet, sunny one, with something small this morning and something tonight, and a lot of open space in between.</description>
-      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-29.mp3" length="3055116" type="audio/mpeg"/>
-      <guid isPermaLink="false">memo-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>4:14</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-29.jpg"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-29.vtt" type="text/vtt" language="en"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-11-29.txt" type="text/plain" language="en"/>
     </item>
   </channel>
 </rss>
