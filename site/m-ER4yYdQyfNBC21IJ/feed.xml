@@ -11,6 +11,18 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="News"/>
     <item>
+      <title>Morning Memo - Sat Jan 2</title>
+      <description>Hey, good morning, Ziad. Hope you slept okay. It&#x27;s Saturday, January second, and it looks like a heading-home day. The calendar just hasn&#x27;t picked a train yet.</description>
+      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2027-01-02.mp3" length="3550711" type="audio/mpeg"/>
+      <guid isPermaLink="false">memo-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 -0400</pubDate>
+      <itunes:duration>4:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2027-01-02.jpg"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2027-01-02.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2027-01-02.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Morning Memo - Fri Jan 1</title>
       <description>Hi, good morning, Ziad. Happy New Year. Hope you got to sleep in a bit. It&#x27;s Friday, January first, and the calendar&#x27;s nearly empty today, with one nice thing in the middle of the afternoon.</description>
       <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2027-01-01.mp3" length="3544128" type="audio/mpeg"/>
@@ -357,18 +369,6 @@
       <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-02.jpg"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-02.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-02.txt" type="text/plain" language="en"/>
-    </item>
-    <item>
-      <title>Morning Memo - Tue Dec 1</title>
-      <description>Hi, good morning, Ziad. Hope you slept okay after all that wind. It&#x27;s Tuesday, December first, so welcome to the last month of the year. Calendar&#x27;s pretty full, starting early and running into the night.</description>
-      <enclosure url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-01.mp3" length="3778604" type="audio/mpeg"/>
-      <guid isPermaLink="false">memo-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>5:14</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-01.jpg"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-01.vtt" type="text/vtt" language="en"/>
-      <podcast:transcript url="https://ppgoesbig.github.io/pod_pals/m-ER4yYdQyfNBC21IJ/episodes/2026-12-01.txt" type="text/plain" language="en"/>
     </item>
   </channel>
 </rss>
